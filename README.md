@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24965433.svg)](https://doi.org/10.5281/zenodo.24965433)
 
-Version 1.0.0. Research software and reproducibility package accompanying a manuscript in preparation by Olena Chepurna, Serhii Kukharenko and Mariia Rohovska (National University "Odesa Law Academy"). The reference to the article will be added after its publication.
+Version 1.0.0. Research software and reproducibility package accompanying a manuscript in preparation. The reference to the article will be added after its publication.
 
 Software DOI: [10.5281/zenodo.24965433](https://doi.org/10.5281/zenodo.24965433)
 

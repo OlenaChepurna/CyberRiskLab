@@ -1,4 +1,4 @@
-"""Shared settings for the verification scripts (paper: Chepurna, Kukharenko, Rohovska, 2026)."""
+"""Shared settings for the CyberRiskLab verification scripts."""
 import sys
 from datetime import date
 from pathlib import Path
