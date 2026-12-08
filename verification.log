@@ -1,0 +1,35 @@
+340 source snapshots and 1843 reconstructed events: PASS
+test_data (test_core.TestKernel.test_data) ... ok
+test_exact (test_core.TestKernel.test_exact) ... ok
+test_export (test_core.TestKernel.test_export) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.087s
+
+OK
+training done 56
+test done 56
+2025 completed
+2026 completed
+checks 3737 pairs 44
+1 40 47 0.768
+2 38 47 0.764
+3 34 47 0.898
+4 39 47 0.46
+5 37 47 0.37
+6 45 47 0.077
+7 47 47 0.0
+FIFO prefix PASS
+EDF prefix PASS
+Adaptive EDF prefix PASS
+Rolling optimization prefix PASS
+stage05/05_03_training_summary.csv SHA-256 MATCH
+stage05/05_03_test_summary.csv SHA-256 MATCH
+stage05/05_04_all_daily.csv SHA-256 MATCH
+stage05/05_05_invariant_checks.csv SHA-256 MATCH
+stage05/05_06_manifest.json SHA-256 MATCH
+stage06/06_02_resource_frontier.csv SHA-256 MATCH
+stage06/06_03_exhaustive_optimizer_checks.csv SHA-256 MATCH
+stage06/06_04_exact_reserve_pairs.csv SHA-256 MATCH
+stage06/06_06_forecast_validation.csv SHA-256 MATCH
+All reference outputs match; 3737 optimizer checks PASS.

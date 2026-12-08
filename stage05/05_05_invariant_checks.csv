@@ -1,0 +1,113 @@
+﻿period,scenario,policy,status
+training,b0_k7_r2_g0.9,FIFO,PASS
+training,b0_k7_r2_g0.9,EDF,PASS
+training,b0_k7_r2_g0.9,Adaptive EDF,PASS
+training,b0_k7_r2_g0.9,Rolling optimization,PASS
+training,b0_k10_r2_g0.9,FIFO,PASS
+training,b0_k10_r2_g0.9,EDF,PASS
+training,b0_k10_r2_g0.9,Adaptive EDF,PASS
+training,b0_k10_r2_g0.9,Rolling optimization,PASS
+training,b0_k14_r2_g0.9,FIFO,PASS
+training,b0_k14_r2_g0.9,EDF,PASS
+training,b0_k14_r2_g0.9,Adaptive EDF,PASS
+training,b0_k14_r2_g0.9,Rolling optimization,PASS
+training,b1_k0_r2_g0.9,FIFO,PASS
+training,b1_k0_r2_g0.9,EDF,PASS
+training,b1_k0_r2_g0.9,Adaptive EDF,PASS
+training,b1_k0_r2_g0.9,Rolling optimization,PASS
+training,b1_k3_r2_g0.9,FIFO,PASS
+training,b1_k3_r2_g0.9,EDF,PASS
+training,b1_k3_r2_g0.9,Adaptive EDF,PASS
+training,b1_k3_r2_g0.9,Rolling optimization,PASS
+training,b1_k7_r2_g0.9,FIFO,PASS
+training,b1_k7_r2_g0.9,EDF,PASS
+training,b1_k7_r2_g0.9,Adaptive EDF,PASS
+training,b1_k7_r2_g0.9,Rolling optimization,PASS
+training,b1_k14_r2_g0.9,FIFO,PASS
+training,b1_k14_r2_g0.9,EDF,PASS
+training,b1_k14_r2_g0.9,Adaptive EDF,PASS
+training,b1_k14_r2_g0.9,Rolling optimization,PASS
+training,b2_k0_r2_g0.9,FIFO,PASS
+training,b2_k0_r2_g0.9,EDF,PASS
+training,b2_k0_r2_g0.9,Adaptive EDF,PASS
+training,b2_k0_r2_g0.9,Rolling optimization,PASS
+training,b2_k3_r2_g0.9,FIFO,PASS
+training,b2_k3_r2_g0.9,EDF,PASS
+training,b2_k3_r2_g0.9,Adaptive EDF,PASS
+training,b2_k3_r2_g0.9,Rolling optimization,PASS
+training,b2_k7_r2_g0.9,FIFO,PASS
+training,b2_k7_r2_g0.9,EDF,PASS
+training,b2_k7_r2_g0.9,Adaptive EDF,PASS
+training,b2_k7_r2_g0.9,Rolling optimization,PASS
+training,b1_k3_r2_g0.5,FIFO,PASS
+training,b1_k3_r2_g0.5,EDF,PASS
+training,b1_k3_r2_g0.5,Adaptive EDF,PASS
+training,b1_k3_r2_g0.5,Rolling optimization,PASS
+training,b1_k3_r2_g0.75,FIFO,PASS
+training,b1_k3_r2_g0.75,EDF,PASS
+training,b1_k3_r2_g0.75,Adaptive EDF,PASS
+training,b1_k3_r2_g0.75,Rolling optimization,PASS
+training,b0_k7_r2_g0.5,FIFO,PASS
+training,b0_k7_r2_g0.5,EDF,PASS
+training,b0_k7_r2_g0.5,Adaptive EDF,PASS
+training,b0_k7_r2_g0.5,Rolling optimization,PASS
+training,b0_k7_r2_g0.75,FIFO,PASS
+training,b0_k7_r2_g0.75,EDF,PASS
+training,b0_k7_r2_g0.75,Adaptive EDF,PASS
+training,b0_k7_r2_g0.75,Rolling optimization,PASS
+test,b0_k7_r2_g0.9,FIFO,PASS
+test,b0_k7_r2_g0.9,EDF,PASS
+test,b0_k7_r2_g0.9,Adaptive EDF,PASS
+test,b0_k7_r2_g0.9,Rolling optimization,PASS
+test,b0_k10_r2_g0.9,FIFO,PASS
+test,b0_k10_r2_g0.9,EDF,PASS
+test,b0_k10_r2_g0.9,Adaptive EDF,PASS
+test,b0_k10_r2_g0.9,Rolling optimization,PASS
+test,b0_k14_r2_g0.9,FIFO,PASS
+test,b0_k14_r2_g0.9,EDF,PASS
+test,b0_k14_r2_g0.9,Adaptive EDF,PASS
+test,b0_k14_r2_g0.9,Rolling optimization,PASS
+test,b1_k0_r2_g0.9,FIFO,PASS
+test,b1_k0_r2_g0.9,EDF,PASS
+test,b1_k0_r2_g0.9,Adaptive EDF,PASS
+test,b1_k0_r2_g0.9,Rolling optimization,PASS
+test,b1_k3_r2_g0.9,FIFO,PASS
+test,b1_k3_r2_g0.9,EDF,PASS
+test,b1_k3_r2_g0.9,Adaptive EDF,PASS
+test,b1_k3_r2_g0.9,Rolling optimization,PASS
+test,b1_k7_r2_g0.9,FIFO,PASS
+test,b1_k7_r2_g0.9,EDF,PASS
+test,b1_k7_r2_g0.9,Adaptive EDF,PASS
+test,b1_k7_r2_g0.9,Rolling optimization,PASS
+test,b1_k14_r2_g0.9,FIFO,PASS
+test,b1_k14_r2_g0.9,EDF,PASS
+test,b1_k14_r2_g0.9,Adaptive EDF,PASS
+test,b1_k14_r2_g0.9,Rolling optimization,PASS
+test,b2_k0_r2_g0.9,FIFO,PASS
+test,b2_k0_r2_g0.9,EDF,PASS
+test,b2_k0_r2_g0.9,Adaptive EDF,PASS
+test,b2_k0_r2_g0.9,Rolling optimization,PASS
+test,b2_k3_r2_g0.9,FIFO,PASS
+test,b2_k3_r2_g0.9,EDF,PASS
+test,b2_k3_r2_g0.9,Adaptive EDF,PASS
+test,b2_k3_r2_g0.9,Rolling optimization,PASS
+test,b2_k7_r2_g0.9,FIFO,PASS
+test,b2_k7_r2_g0.9,EDF,PASS
+test,b2_k7_r2_g0.9,Adaptive EDF,PASS
+test,b2_k7_r2_g0.9,Rolling optimization,PASS
+test,b1_k3_r2_g0.5,FIFO,PASS
+test,b1_k3_r2_g0.5,EDF,PASS
+test,b1_k3_r2_g0.5,Adaptive EDF,PASS
+test,b1_k3_r2_g0.5,Rolling optimization,PASS
+test,b1_k3_r2_g0.75,FIFO,PASS
+test,b1_k3_r2_g0.75,EDF,PASS
+test,b1_k3_r2_g0.75,Adaptive EDF,PASS
+test,b1_k3_r2_g0.75,Rolling optimization,PASS
+test,b0_k7_r2_g0.5,FIFO,PASS
+test,b0_k7_r2_g0.5,EDF,PASS
+test,b0_k7_r2_g0.5,Adaptive EDF,PASS
+test,b0_k7_r2_g0.5,Rolling optimization,PASS
+test,b0_k7_r2_g0.75,FIFO,PASS
+test,b0_k7_r2_g0.75,EDF,PASS
+test,b0_k7_r2_g0.75,Adaptive EDF,PASS
+test,b0_k7_r2_g0.75,Rolling optimization,PASS

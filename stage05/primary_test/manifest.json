@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "parameters": {
+    "start": "2026-01-05",
+    "end": "2026-11-29",
+    "b": 1,
+    "k": 3,
+    "rmax": 2,
+    "gamma": 0.9
+  },
+  "source_sha256": "32ed94b956c16ecf66cbcac15ba63fbbbd2d59b1986a8aad08687be0d7c5b0f0",
+  "source_filename": "03_02_KEV_catalogue_events.csv",
+  "metrics": "End-of-day counterfactual scheduling; not actual remediation or financial losses",
+  "summary": [
+    {
+      "policy": "FIFO",
+      "arrivals": 325,
+      "completed": 311,
+      "cancelled": 1,
+      "removed_after_completion": 0,
+      "remaining": 13,
+      "missed": 77,
+      "overdue_days": 132,
+      "exposure_days": 605,
+      "reserve_used": 72,
+      "reserve_budget": 141
+    },
+    {
+      "policy": "EDF",
+      "arrivals": 325,
+      "completed": 311,
+      "cancelled": 1,
+      "removed_after_completion": 0,
+      "remaining": 13,
+      "missed": 32,
+      "overdue_days": 46,
+      "exposure_days": 605,
+      "reserve_used": 72,
+      "reserve_budget": 141
+    },
+    {
+      "policy": "Adaptive EDF",
+      "arrivals": 325,
+      "completed": 314,
+      "cancelled": 1,
+      "removed_after_completion": 0,
+      "remaining": 10,
+      "missed": 6,
+      "overdue_days": 11,
+      "exposure_days": 350,
+      "reserve_used": 101,
+      "reserve_budget": 141
+    },
+    {
+      "policy": "Rolling optimization",
+      "arrivals": 325,
+      "completed": 314,
+      "cancelled": 1,
+      "removed_after_completion": 0,
+      "remaining": 10,
+      "missed": 9,
+      "overdue_days": 14,
+      "exposure_days": 345,
+      "reserve_used": 101,
+      "reserve_budget": 141
+    }
+  ]
+}

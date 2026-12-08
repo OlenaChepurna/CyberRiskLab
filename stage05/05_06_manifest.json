@@ -1,0 +1,8 @@
+{
+  "source_sha256": "32ed94b956c16ecf66cbcac15ba63fbbbd2d59b1986a8aad08687be0d7c5b0f0",
+  "core_sha256": "5127b603205f25ba539a77b07742f50bcdd62cca0b4ef6ff54381ad2362cf2f3",
+  "protocol_sha256": "cb97f49a635f8bc69dc0833e066d33c906df5b3b4d21b9991f46e01f1b5b7062",
+  "scenarios_per_period": 14,
+  "runs": 112,
+  "daily_rows": 36848
+}

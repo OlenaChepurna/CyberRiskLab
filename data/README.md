@@ -1,0 +1,5 @@
+# Data sources and license
+Primary source: CISA Known Exploited Vulnerabilities Catalog, official mirror https://github.com/cisagov/kev-data .
+License: CC0 1.0 Universal, as stated in the repository LICENSE (https://github.com/cisagov/kev-data/blob/develop/LICENSE). A copy is included as LICENSE-CC0-1.0.txt. External websites referenced within the catalogue retain their own terms; no endorsement or authorization to use CISA/DHS insignia is implied.
+The archive KEV_original_csv_snapshots.tar.gz contains the original catalogue CSVs, named by exact Git commit. The manifest records commit SHA, UTC timestamp, row count and SHA-256 for each CSV. Dates 2025-01-27 through 2026-12-04; cutoff 2026-12-07 23:59:59 UTC. The derived event file is in stage03 and the identical input in stage04/CyberRiskLab/data.
+CVE metadata was used for a preliminary temporal-quality assessment only; final CVE attributes were excluded from the scheduler. The full CVE archive is not redistributed in this package. Source: https://github.com/CVEProject/cvelistV5 . No third-party website content was downloaded into this package.

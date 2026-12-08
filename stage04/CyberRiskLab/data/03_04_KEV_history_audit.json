@@ -1,0 +1,26 @@
+{
+  "snapshots": 340,
+  "first": {
+    "commit": "2dd57cfafb7bfc237b22d9cb0749fe44923d8c3f",
+    "commit_utc": "2025-01-27T22:38:50+00:00",
+    "records": 1252,
+    "sha256_csv": "bfc608cd6e64172e89491d1caf2ca315020ce74c3e88adf32a417177b7317000"
+  },
+  "last": {
+    "commit": "3e9ea62d609114762f7e6d3d210bfb89eb8bac66",
+    "commit_utc": "2026-12-04T22:21:38+00:00",
+    "records": 1814,
+    "sha256_csv": "2bc6299ff4ae1571221e64ba1f4664ee20199488dbce23846f415efab04cbae1"
+  },
+  "counts": {
+    "initial": 1252,
+    "added": 565,
+    "date_modified": 23,
+    "removed": 3
+  },
+  "changed_due_date_events": 23,
+  "changed_date_added_events": 3,
+  "initial_stock": 1252,
+  "unique_observed": 1817,
+  "last_records": 1814
+}

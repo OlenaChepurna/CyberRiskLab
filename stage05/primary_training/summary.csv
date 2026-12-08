@@ -1,0 +1,5 @@
+﻿policy,arrivals,completed,cancelled,removed_after_completion,remaining,missed,overdue_days,exposure_days,reserve_used,reserve_budget
+FIFO,232,232,0,2,0,3,4,286,51,141
+EDF,232,232,0,2,0,1,1,286,51,141
+Adaptive EDF,232,232,0,2,0,0,0,230,81,141
+Rolling optimization,232,232,0,2,0,0,0,230,81,141
